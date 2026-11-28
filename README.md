@@ -11,7 +11,7 @@ Google'ın ülke ülke iki listesini RSS 2.0 beslemelerine çevirir; [x-gundem-r
 
 ## Öğeler
 
-- **Manşet:** Google News'in o ülkedeki "Öne çıkanlar" listesinin ilk 20 olayı, Google'ın sırasıyla. Başlık bayrak ve özgün başlıktır, bağlantı haberin kendisidir. Gövde:
+- **Manşet:** Google News'in o ülkedeki "Öne çıkanlar" listesinin ilk 10 olayı, Google'ın sırasıyla. Başlık bayrak ve özgün başlıktır, bağlantı haberin kendisidir. Gövde:
   - dili İngilizce ya da Türkçe değilse başlığın İngilizce ve Türkçe çevirisi,
   - ayırıcının altında aynı olayı yazan öteki kaynaklar (Google'ın kümesi),
   - en sonda ülke, kaynak, saat ve dil.

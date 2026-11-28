@@ -22,7 +22,7 @@ const SEARCH = 'https://news.google.com/rss/search';
 const ENGLISH_NEWS = 'hl=en-US&gl=US&ceid=US:en';
 const TRENDS = 'https://trends.google.com/trending/rss';
 const TRANSLATE = 'https://translate.googleapis.com/translate_a/t';
-const HEADLINES = 20;                         // ülke başına beslemeye giren manşet (Google'ın sırasıyla)
+const HEADLINES = 10;                         // ülke başına beslemeye giren manşet (Google'ın sırasıyla; 28 Kas 2026'ya dek 20: ülke başına günde ~100 öğe, çoğu okunmadı)
 const GAP_MS = 1_000;                         // Google News ve Trends istekleri arasındaki en kısa ara
 const TRANSLATE_BATCH = 40, TRANSLATE_CHARS = 4_000; // bir çeviri isteğindeki en çok metin ve karakter
 const TRANSLATE_GAP_MS = 1_000;
